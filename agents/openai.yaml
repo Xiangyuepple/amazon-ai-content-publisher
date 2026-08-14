@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon AI Content Publisher"
+  short_description: "Turn Amazon AI research into verified SEO content"
+  default_prompt: "Use $amazon-ai-content-publisher to turn Amazon AI research into a concise, source-checked SEO content package."
